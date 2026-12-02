@@ -1,0 +1,2373 @@
+{
+  "contract_version": "0.1.0",
+  "domain": "ES32Lab",
+  "source_revision": "187399077323a9fd8508c0b4cf6ccdf78fd644c2a346815d963036b961968d2e",
+  "revisions": {
+    "videos": "0.13.2",
+    "examples": "0.12.3"
+  },
+  "applicable_versions": null,
+  "records": [
+    {
+      "source_id": "video:xpoNbSA8pPM",
+      "type": "video",
+      "public_url": "https://youtu.be/xpoNbSA8pPM",
+      "locator": null,
+      "evidence": "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab",
+      "terms": [
+        "P17_G",
+        "P16_Y",
+        "P13_R",
+        "P12_B",
+        "BAT RESET",
+        "EX0",
+        "EX1",
+        "EX3",
+        "EX4"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:0",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=0",
+      "locator": {
+        "seconds": 0,
+        "time": "00:00"
+      },
+      "evidence": "Apresentacao",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:40",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=40",
+      "locator": {
+        "seconds": 40,
+        "time": "00:40"
+      },
+      "evidence": "Compatibilidade com shields ESP32",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:107",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=107",
+      "locator": {
+        "seconds": 107,
+        "time": "01:47"
+      },
+      "evidence": "Alimentacao pela porta USB",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:126",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=126",
+      "locator": {
+        "seconds": 126,
+        "time": "02:06"
+      },
+      "evidence": "Alimentacao por fonte de 9 V, borne vermelho e conector DC",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:135",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=135",
+      "locator": {
+        "seconds": 135,
+        "time": "02:15"
+      },
+      "evidence": "Alimentacao por baterias no borne verde",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:197",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=197",
+      "locator": {
+        "seconds": 197,
+        "time": "03:17"
+      },
+      "evidence": "LEDs da ES32Lab",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:198",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=198",
+      "locator": {
+        "seconds": 198,
+        "time": "03:18"
+      },
+      "evidence": "Potenciometros",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:200",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=200",
+      "locator": {
+        "seconds": 200,
+        "time": "03:20"
+      },
+      "evidence": "Sensor LDR",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:201",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=201",
+      "locator": {
+        "seconds": 201,
+        "time": "03:21"
+      },
+      "evidence": "Sensor de temperatura analogico",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:203",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=203",
+      "locator": {
+        "seconds": 203,
+        "time": "03:23"
+      },
+      "evidence": "Teclado analogico com 5 teclas",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:207",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=207",
+      "locator": {
+        "seconds": 207,
+        "time": "03:27"
+      },
+      "evidence": "Buzzer",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:214",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=214",
+      "locator": {
+        "seconds": 214,
+        "time": "03:34"
+      },
+      "evidence": "Leitor de cartao microSD",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:216",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=216",
+      "locator": {
+        "seconds": 216,
+        "time": "03:36"
+      },
+      "evidence": "Conector para display SPI TFT",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab",
+        "display_connection",
+        "conectar display",
+        "encaixar display",
+        "kit com display",
+        "display TFT",
+        "conector do display",
+        "onde liga o display"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:223",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=223",
+      "locator": {
+        "seconds": 223,
+        "time": "03:43"
+      },
+      "evidence": "Conector I2C",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab",
+        "i2c_connector",
+        "conector I2C",
+        "ligar sensor I2C",
+        "modulo I2C",
+        "RTC I2C",
+        "VL53L0X"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:224",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=224",
+      "locator": {
+        "seconds": 224,
+        "time": "03:44"
+      },
+      "evidence": "Ponte H para dois motores DC no borne azul",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:227",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=227",
+      "locator": {
+        "seconds": 227,
+        "time": "03:47"
+      },
+      "evidence": "Expansao de 8 GPIOs extras por I2C",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:232",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=232",
+      "locator": {
+        "seconds": 232,
+        "time": "03:52"
+      },
+      "evidence": "Conector para camera de video OV2640",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab",
+        "camera_connection",
+        "conectar camera",
+        "encaixar camera",
+        "camera OV2640",
+        "conector da camera",
+        "kit com camera"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:250",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=250",
+      "locator": {
+        "seconds": 250,
+        "time": "04:10"
+      },
+      "evidence": "Informacoes de GPIO escritas na propria placa",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:301",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=301",
+      "locator": {
+        "seconds": 301,
+        "time": "05:01"
+      },
+      "evidence": "Aplicacao dos jumpers vermelhos",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:324",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=324",
+      "locator": {
+        "seconds": 324,
+        "time": "05:24"
+      },
+      "evidence": "Aplicacao dos jumpers verdes",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:358",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=358",
+      "locator": {
+        "seconds": 358,
+        "time": "05:58"
+      },
+      "evidence": "Aplicacao dos jumpers azuis",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:383",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=383",
+      "locator": {
+        "seconds": 383,
+        "time": "06:23"
+      },
+      "evidence": "Aplicacao dos jumpers brancos",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:xpoNbSA8pPM:426",
+      "type": "chapter",
+      "public_url": "https://youtu.be/xpoNbSA8pPM?t=426",
+      "locator": {
+        "seconds": 426,
+        "time": "07:06"
+      },
+      "evidence": "Aplicacao dos jumpers pretos",
+      "terms": [
+        "ESP32 sem protoboard!? Conheca cada detalhe do hardware da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "video:Hmef1ZIjxbs",
+      "type": "video",
+      "public_url": "https://youtu.be/Hmef1ZIjxbs",
+      "locator": null,
+      "evidence": "ES32Lab agora esta no pacote oficial ESP32 da Espressif!",
+      "terms": [
+        "Espressif",
+        "Espressif Systems",
+        "ESP32",
+        "Arduino-ESP32",
+        "Arduino IDE",
+        "ES32Lab",
+        "ES Developer ES32Lab",
+        "esp32 por Espressif Systems",
+        "3.3.11",
+        "es32lab",
+        "suporte oficial",
+        "repositorio oficial",
+        "Pull Request",
+        "definicao de placa",
+        "placa brasileira",
+        "tecnologia brasileira",
+        "official_arduino_esp32_support",
+        "ES32Lab e oficial",
+        "ES32Lab esta na Espressif",
+        "ES32Lab no pacote da Espressif",
+        "ES32Lab no Arduino-ESP32",
+        "Espressif reconhece a ES32Lab",
+        "suporte oficial da ES32Lab",
+        "versao do pacote ESP32",
+        "esp32 por Espressif Systems 3.3.11",
+        "projeto brasileiro no Arduino-ESP32",
+        "credibilidade da ES32Lab"
+      ]
+    },
+    {
+      "source_id": "video:RfHCgr7BZb4",
+      "type": "video",
+      "public_url": "https://youtu.be/RfHCgr7BZb4",
+      "locator": null,
+      "evidence": "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+      "terms": [
+        "Arduino IDE",
+        "Arduino IDE 2.x",
+        "Windows",
+        "Microsoft Store",
+        "ESP32 by Espressif Systems",
+        "Gerenciador de Placas",
+        "Gerenciador de Bibliotecas",
+        "ES32Lab",
+        "ES Developer ES32Lab",
+        "NodeMCU-32S",
+        "porta COM",
+        "compilar",
+        "enviar",
+        "upload",
+        "download mode",
+        "modo de gravacao",
+        "BOOT",
+        "EN",
+        "IO0",
+        "RESET",
+        "RST",
+        "ENABLE",
+        "Monitor Serial",
+        "baud rate",
+        "115200",
+        "9600",
+        "caracteres ilegiveis",
+        "Space Invader"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:0",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=0",
+      "locator": {
+        "seconds": 0,
+        "time": "00:00"
+      },
+      "evidence": "Comece aqui",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:21",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=21",
+      "locator": {
+        "seconds": 21,
+        "time": "00:21"
+      },
+      "evidence": "ES32Lab AI como apoio para duvidas e diagnostico",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:59",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=59",
+      "locator": {
+        "seconds": 59,
+        "time": "00:59"
+      },
+      "evidence": "Instalacao da Arduino IDE no Windows",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+        "arduino_ide_setup",
+        "instalar Arduino IDE",
+        "baixar Arduino IDE",
+        "Arduino IDE no Windows",
+        "Arduino IDE do zero",
+        "primeira instalacao Arduino IDE",
+        "Microsoft Store Arduino IDE",
+        "mudar idioma Arduino IDE",
+        "Arduino IDE em portugues",
+        "configurar Arduino IDE"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:99",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=99",
+      "locator": {
+        "seconds": 99,
+        "time": "01:39"
+      },
+      "evidence": "Mudar idioma da Arduino IDE para portugues",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:137",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=137",
+      "locator": {
+        "seconds": 137,
+        "time": "02:17"
+      },
+      "evidence": "Instalar ESP32 by Espressif Systems",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+        "esp32_package_and_es32lab_setup",
+        "instalar ESP32 na Arduino IDE",
+        "ESP32 by Espressif Systems",
+        "pacote ESP32 Arduino IDE",
+        "Gerenciador de Placas",
+        "ES32Lab nao aparece na Arduino IDE",
+        "instalar ES32Lab na Arduino IDE",
+        "selecionar ES32Lab na Arduino IDE",
+        "selecionar ES Developer ES32Lab",
+        "selecionar porta COM",
+        "porta COM ESP32",
+        "porta COM ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:182",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=182",
+      "locator": {
+        "seconds": 182,
+        "time": "03:02"
+      },
+      "evidence": "Selecionar placa ESP32 e porta COM",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:208",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=208",
+      "locator": {
+        "seconds": 208,
+        "time": "03:28"
+      },
+      "evidence": "Selecionar ES Developer ES32Lab",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+        "arduino_ide_board_selection",
+        "qual placa selecionar na Arduino IDE",
+        "placa ES Developer ES32Lab",
+        "board ID es32lab",
+        "ES32Lab aparece na Arduino IDE",
+        "selecionar ES32Lab na Arduino IDE",
+        "NodeMCU-32S ou ES32Lab",
+        "ESP32 Dev Module ou ES32Lab",
+        "a partir de qual versao aparece a ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:240",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=240",
+      "locator": {
+        "seconds": 240,
+        "time": "04:00"
+      },
+      "evidence": "Instalar bibliotecas na Arduino IDE",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+        "arduino_ide_library_installation",
+        "instalar biblioteca Arduino IDE",
+        "instalar biblioteca ES32Lab",
+        "Gerenciador de Bibliotecas",
+        "biblioteca ES32Lab",
+        "dependencias Arduino IDE",
+        "instalar dependencias",
+        "biblioteca faltando",
+        "como instalar biblioteca"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:275",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=275",
+      "locator": {
+        "seconds": 275,
+        "time": "04:35"
+      },
+      "evidence": "Abrir exemplo oficial Space Invader",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+        "first_example_compile",
+        "primeiro programa Arduino IDE",
+        "compilar primeiro programa",
+        "abrir exemplos da ES32Lab",
+        "onde ficam os exemplos da ES32Lab",
+        "Arquivo Exemplos ES32Lab",
+        "exemplo Space Invader",
+        "compilar exemplo ES32Lab",
+        "compilar e enviar",
+        "botao verificar Arduino IDE",
+        "botao enviar Arduino IDE"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:332",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=332",
+      "locator": {
+        "seconds": 332,
+        "time": "05:32"
+      },
+      "evidence": "Erro de gravacao e procedimento BOOT + EN",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+        "esp32_upload_boot_en",
+        "ESP32 nao grava",
+        "ESP32 nao faz upload",
+        "erro de upload ESP32",
+        "erro de gravacao ESP32",
+        "ESP32 download mode",
+        "modo de gravacao ESP32",
+        "BOOT EN",
+        "BOOT e EN",
+        "IO0",
+        "RESET",
+        "RST",
+        "ENABLE",
+        "Failed to connect to ESP32",
+        "Timed out waiting for packet header"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:469",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=469",
+      "locator": {
+        "seconds": 469,
+        "time": "07:49"
+      },
+      "evidence": "Monitor Serial e correcao de baud rate",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas",
+        "serial_monitor_baud_rate",
+        "Monitor Serial",
+        "Monitor Serial ilegiveis",
+        "Monitor Serial caracteres estranhos",
+        "caracteres estranhos",
+        "caracteres ilegiveis",
+        "baud rate",
+        "velocidade serial",
+        "115200",
+        "9600",
+        "Serial.begin",
+        "monitor serial em branco",
+        "dados baguncados no serial"
+      ]
+    },
+    {
+      "source_id": "chapter:RfHCgr7BZb4:513",
+      "type": "chapter",
+      "public_url": "https://youtu.be/RfHCgr7BZb4?t=513",
+      "locator": {
+        "seconds": 513,
+        "time": "08:33"
+      },
+      "evidence": "Recapitulacao",
+      "terms": [
+        "Como Instalar e Configurar Arduino IDE do Zero: ESP32, ES32Lab e Bibliotecas"
+      ]
+    },
+    {
+      "source_id": "video:F3Kxc9TrW4A",
+      "type": "video",
+      "public_url": "https://youtu.be/F3Kxc9TrW4A",
+      "locator": null,
+      "evidence": "ES32Lab - Ganhe tempo de desenvolvimento e prototipagem em seus projetos com ESP32",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:F3Kxc9TrW4A:0",
+      "type": "chapter",
+      "public_url": "https://youtu.be/F3Kxc9TrW4A?t=0",
+      "locator": {
+        "seconds": 0,
+        "time": "00:00"
+      },
+      "evidence": "Introducao",
+      "terms": [
+        "ES32Lab - Ganhe tempo de desenvolvimento e prototipagem em seus projetos com ESP32"
+      ]
+    },
+    {
+      "source_id": "chapter:F3Kxc9TrW4A:35",
+      "type": "chapter",
+      "public_url": "https://youtu.be/F3Kxc9TrW4A?t=35",
+      "locator": {
+        "seconds": 35,
+        "time": "00:35"
+      },
+      "evidence": "Caracteristicas tecnicas da ES32Lab",
+      "terms": [
+        "ES32Lab - Ganhe tempo de desenvolvimento e prototipagem em seus projetos com ESP32"
+      ]
+    },
+    {
+      "source_id": "chapter:F3Kxc9TrW4A:77",
+      "type": "chapter",
+      "public_url": "https://youtu.be/F3Kxc9TrW4A?t=77",
+      "locator": {
+        "seconds": 77,
+        "time": "01:17"
+      },
+      "evidence": "Evolucao da ES32Lab",
+      "terms": [
+        "ES32Lab - Ganhe tempo de desenvolvimento e prototipagem em seus projetos com ESP32"
+      ]
+    },
+    {
+      "source_id": "chapter:F3Kxc9TrW4A:111",
+      "type": "chapter",
+      "public_url": "https://youtu.be/F3Kxc9TrW4A?t=111",
+      "locator": {
+        "seconds": 111,
+        "time": "01:51"
+      },
+      "evidence": "Aplicacoes praticas e beneficios",
+      "terms": [
+        "ES32Lab - Ganhe tempo de desenvolvimento e prototipagem em seus projetos com ESP32"
+      ]
+    },
+    {
+      "source_id": "chapter:F3Kxc9TrW4A:175",
+      "type": "chapter",
+      "public_url": "https://youtu.be/F3Kxc9TrW4A?t=175",
+      "locator": {
+        "seconds": 175,
+        "time": "02:55"
+      },
+      "evidence": "Modelo comercial e cursos digitais",
+      "terms": [
+        "ES32Lab - Ganhe tempo de desenvolvimento e prototipagem em seus projetos com ESP32"
+      ]
+    },
+    {
+      "source_id": "video:ib710RwafEg",
+      "type": "video",
+      "public_url": "https://youtu.be/ib710RwafEg",
+      "locator": null,
+      "evidence": "Montagem dos componentes eletronicos da ES32Lab",
+      "terms": []
+    },
+    {
+      "source_id": "video:kJGLYhQo1t8",
+      "type": "video",
+      "public_url": "https://youtu.be/kJGLYhQo1t8",
+      "locator": null,
+      "evidence": "ES32Lab - Sua fabricacao, distribuicao e proximos passos evolutivos",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:kJGLYhQo1t8:23",
+      "type": "chapter",
+      "public_url": "https://youtu.be/kJGLYhQo1t8?t=23",
+      "locator": {
+        "seconds": 23,
+        "time": "00:23"
+      },
+      "evidence": "Visao e estudo de mercado",
+      "terms": [
+        "ES32Lab - Sua fabricacao, distribuicao e proximos passos evolutivos"
+      ]
+    },
+    {
+      "source_id": "chapter:kJGLYhQo1t8:51",
+      "type": "chapter",
+      "public_url": "https://youtu.be/kJGLYhQo1t8?t=51",
+      "locator": {
+        "seconds": 51,
+        "time": "00:51"
+      },
+      "evidence": "Fabricacao atual na epoca",
+      "terms": [
+        "ES32Lab - Sua fabricacao, distribuicao e proximos passos evolutivos"
+      ]
+    },
+    {
+      "source_id": "chapter:kJGLYhQo1t8:89",
+      "type": "chapter",
+      "public_url": "https://youtu.be/kJGLYhQo1t8?t=89",
+      "locator": {
+        "seconds": 89,
+        "time": "01:29"
+      },
+      "evidence": "Melhorar a fabricacao",
+      "terms": [
+        "ES32Lab - Sua fabricacao, distribuicao e proximos passos evolutivos"
+      ]
+    },
+    {
+      "source_id": "chapter:kJGLYhQo1t8:137",
+      "type": "chapter",
+      "public_url": "https://youtu.be/kJGLYhQo1t8?t=137",
+      "locator": {
+        "seconds": 137,
+        "time": "02:17"
+      },
+      "evidence": "Comercializacao",
+      "terms": [
+        "ES32Lab - Sua fabricacao, distribuicao e proximos passos evolutivos"
+      ]
+    },
+    {
+      "source_id": "video:wMmFRAjCwe4",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/wMmFRAjCwe4",
+      "locator": null,
+      "evidence": "Super Mario tocando em uma placa ESP32? Conheca a ES32Lab",
+      "terms": [
+        "Buzzer",
+        "buzzer onboard",
+        "P_BUZZER",
+        "ES_Buzzer",
+        "ES_Buzzer_superMario",
+        "Super Mario",
+        "melodia",
+        "notas musicais",
+        "Arduino IDE",
+        "exemplos da biblioteca",
+        "ES Developer ES32Lab",
+        "buzzer_example",
+        "buzzer",
+        "exemplo de buzzer",
+        "melodia Super Mario",
+        "melodia no buzzer",
+        "tocar musica no buzzer",
+        "como usar o buzzer",
+        "abrir exemplo de buzzer",
+        "feedback sonoro"
+      ]
+    },
+    {
+      "source_id": "video:EUerpwKTt8I",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/EUerpwKTt8I",
+      "locator": null,
+      "evidence": "Biblioteca da ES32Lab gerando sinal PWM pelo expansor de GPIO I2C",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:EUerpwKTt8I:5",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/EUerpwKTt8I?t=5",
+      "locator": {
+        "seconds": 5,
+        "time": "00:05"
+      },
+      "evidence": "Demonstracao dos pulsos PWM gerados pelo expansor I2C",
+      "terms": [
+        "Biblioteca da ES32Lab gerando sinal PWM pelo expansor de GPIO I2C"
+      ]
+    },
+    {
+      "source_id": "chapter:EUerpwKTt8I:11",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/EUerpwKTt8I?t=11",
+      "locator": {
+        "seconds": 11,
+        "time": "00:11"
+      },
+      "evidence": "Controle do comprimento da onda do LED branco",
+      "terms": [
+        "Biblioteca da ES32Lab gerando sinal PWM pelo expansor de GPIO I2C"
+      ]
+    },
+    {
+      "source_id": "video:r2p_1au__l8",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/r2p_1au__l8",
+      "locator": null,
+      "evidence": "Controle de Motor DC com Facilidade usando a ES32Lab",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:r2p_1au__l8:10",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/r2p_1au__l8?t=10",
+      "locator": {
+        "seconds": 10,
+        "time": "00:10"
+      },
+      "evidence": "Motor girando em diferentes velocidades",
+      "terms": [
+        "Controle de Motor DC com Facilidade usando a ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:r2p_1au__l8:20",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/r2p_1au__l8?t=20",
+      "locator": {
+        "seconds": 20,
+        "time": "00:20"
+      },
+      "evidence": "Codigo de controle",
+      "terms": [
+        "Controle de Motor DC com Facilidade usando a ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:r2p_1au__l8:26",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/r2p_1au__l8?t=26",
+      "locator": {
+        "seconds": 26,
+        "time": "00:26"
+      },
+      "evidence": "Controle do motor com poucas linhas de comando",
+      "terms": [
+        "Controle de Motor DC com Facilidade usando a ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:r2p_1au__l8:32",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/r2p_1au__l8?t=32",
+      "locator": {
+        "seconds": 32,
+        "time": "00:32"
+      },
+      "evidence": "Inicializacao da classe de controle de motores por I2C",
+      "terms": [
+        "Controle de Motor DC com Facilidade usando a ES32Lab"
+      ]
+    },
+    {
+      "source_id": "video:W249sI2f9ec",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/W249sI2f9ec",
+      "locator": null,
+      "evidence": "Carro RC Bluetooth em acao com ESP32 e ES32Lab",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:W249sI2f9ec:7",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/W249sI2f9ec?t=7",
+      "locator": {
+        "seconds": 7,
+        "time": "00:07"
+      },
+      "evidence": "Codigo enxuto e eficiente",
+      "terms": [
+        "Carro RC Bluetooth em acao com ESP32 e ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:W249sI2f9ec:19",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/W249sI2f9ec?t=19",
+      "locator": {
+        "seconds": 19,
+        "time": "00:19"
+      },
+      "evidence": "Mecanismo de direcao diferencial",
+      "terms": [
+        "Carro RC Bluetooth em acao com ESP32 e ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:W249sI2f9ec:35",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/W249sI2f9ec?t=35",
+      "locator": {
+        "seconds": 35,
+        "time": "00:35"
+      },
+      "evidence": "Movimentacao dos motores e controle pelo smartphone",
+      "terms": [
+        "Carro RC Bluetooth em acao com ESP32 e ES32Lab"
+      ]
+    },
+    {
+      "source_id": "video:VJWxhdsf7Ts",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/VJWxhdsf7Ts",
+      "locator": null,
+      "evidence": "Prototipagem de Cadeira de Rodas com ES32Lab",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:VJWxhdsf7Ts:9",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/VJWxhdsf7Ts?t=9",
+      "locator": {
+        "seconds": 9,
+        "time": "00:09"
+      },
+      "evidence": "Maquete da cadeira de rodas em MDF",
+      "terms": [
+        "Prototipagem de Cadeira de Rodas com ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:VJWxhdsf7Ts:19",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/VJWxhdsf7Ts?t=19",
+      "locator": {
+        "seconds": 19,
+        "time": "00:19"
+      },
+      "evidence": "Controle via Bluetooth e smartphone",
+      "terms": [
+        "Prototipagem de Cadeira de Rodas com ES32Lab"
+      ]
+    },
+    {
+      "source_id": "video:su6AnS6Qh3g",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/su6AnS6Qh3g",
+      "locator": null,
+      "evidence": "Como controlar um servo motor e um motor DC de forma facil?",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:su6AnS6Qh3g:10",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/su6AnS6Qh3g?t=10",
+      "locator": {
+        "seconds": 10,
+        "time": "00:10"
+      },
+      "evidence": "Dois motores DC controlados pela ponte H da ES32Lab",
+      "terms": [
+        "Como controlar um servo motor e um motor DC de forma facil?"
+      ]
+    },
+    {
+      "source_id": "chapter:su6AnS6Qh3g:31",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/su6AnS6Qh3g?t=31",
+      "locator": {
+        "seconds": 31,
+        "time": "00:31"
+      },
+      "evidence": "Servo motor de 7.7 Nm",
+      "terms": [
+        "Como controlar um servo motor e um motor DC de forma facil?"
+      ]
+    },
+    {
+      "source_id": "chapter:su6AnS6Qh3g:53",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/su6AnS6Qh3g?t=53",
+      "locator": {
+        "seconds": 53,
+        "time": "00:53"
+      },
+      "evidence": "Controlando dois motores DC simultaneamente",
+      "terms": [
+        "Como controlar um servo motor e um motor DC de forma facil?"
+      ]
+    },
+    {
+      "source_id": "video:wQOFPJsQgkY",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/wQOFPJsQgkY",
+      "locator": null,
+      "evidence": "Como Criar um Carro de Controle Remoto com ESP32 e ES32Lab",
+      "terms": []
+    },
+    {
+      "source_id": "chapter:wQOFPJsQgkY:3",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/wQOFPJsQgkY?t=3",
+      "locator": {
+        "seconds": 3,
+        "time": "00:03"
+      },
+      "evidence": "Aplicacao pratica da ES32Lab",
+      "terms": [
+        "Como Criar um Carro de Controle Remoto com ESP32 e ES32Lab"
+      ]
+    },
+    {
+      "source_id": "chapter:wQOFPJsQgkY:13",
+      "type": "chapter",
+      "public_url": "https://youtube.com/shorts/wQOFPJsQgkY?t=13",
+      "locator": {
+        "seconds": 13,
+        "time": "00:13"
+      },
+      "evidence": "Substituicao da eletronica danificada pela ES32Lab",
+      "terms": [
+        "Como Criar um Carro de Controle Remoto com ESP32 e ES32Lab"
+      ]
+    },
+    {
+      "source_id": "video:GlA0fK9oJpM",
+      "type": "video",
+      "public_url": "https://youtu.be/GlA0fK9oJpM",
+      "locator": null,
+      "evidence": "Campus Party Sao Paulo 2023 - Melhores Momentos",
+      "terms": []
+    },
+    {
+      "source_id": "video:ArKiVZ7SD3k",
+      "type": "video",
+      "public_url": "https://youtu.be/ArKiVZ7SD3k",
+      "locator": null,
+      "evidence": "Startup Summit 2023 Melhores momentos",
+      "terms": []
+    },
+    {
+      "source_id": "video:WQi4I71V9Gc",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/WQi4I71V9Gc",
+      "locator": null,
+      "evidence": "Novidade na ES Developer: Pick and Place Chegou",
+      "terms": []
+    },
+    {
+      "source_id": "video:FE-2VqOkg4w",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/FE-2VqOkg4w",
+      "locator": null,
+      "evidence": "Primeiros Testes da Pick and Place na ES Developer",
+      "terms": []
+    },
+    {
+      "source_id": "video:7tGcQZmSnIk",
+      "type": "video",
+      "public_url": "https://www.youtube.com/shorts/7tGcQZmSnIk",
+      "locator": null,
+      "evidence": "Crie seu MVP e Prototipos com a Nova Pick and Place da ES Developer",
+      "terms": []
+    },
+    {
+      "source_id": "video:aKPqb0QB3k4",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/aKPqb0QB3k4",
+      "locator": null,
+      "evidence": "Como Criar um MVP Eletronico para Sua Startup?",
+      "terms": []
+    },
+    {
+      "source_id": "video:xL1lQShAKMw",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/xL1lQShAKMw",
+      "locator": null,
+      "evidence": "Gerador de Pulso PWM para Mecanicos",
+      "terms": []
+    },
+    {
+      "source_id": "video:1t1Zswzi0uE",
+      "type": "video",
+      "public_url": "https://youtu.be/1t1Zswzi0uE",
+      "locator": null,
+      "evidence": "Pegue Seu Cupom de Desconto e Potencialize Seus Projetos com a ES32Lab",
+      "terms": []
+    },
+    {
+      "source_id": "video:WT7UDy5K5_M",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/WT7UDy5K5_M",
+      "locator": null,
+      "evidence": "Projeto Piscina de Ondas - Bastidores com 15 Servo Motores",
+      "terms": []
+    },
+    {
+      "source_id": "video:d8hisguWpaI",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/d8hisguWpaI",
+      "locator": null,
+      "evidence": "Projeto Piscina de Ondas - Controle com 11 ESP32",
+      "terms": []
+    },
+    {
+      "source_id": "video:n46-4P3UL-g",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/n46-4P3UL-g",
+      "locator": null,
+      "evidence": "Piscina de Ondas - Primeiros Testes com a Nova Mecanica",
+      "terms": []
+    },
+    {
+      "source_id": "video:dbIAl2nuZFU",
+      "type": "video",
+      "public_url": "https://youtube.com/shorts/dbIAl2nuZFU",
+      "locator": null,
+      "evidence": "Piscina de Ondas Funcionando - Resultado Final",
+      "terms": []
+    },
+    {
+      "source_id": "example:examples/LEDs/ledBlink/ledBlink.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/LEDs/ledBlink/ledBlink.ino",
+      "locator": {
+        "path": "examples/LEDs/ledBlink/ledBlink.ino"
+      },
+      "evidence": "LED piscando",
+      "terms": [
+        "piscar LED, saida digital, `pinMode`, `digitalWrite`",
+        "LEDs",
+        "P_LED_GREEN",
+        "P_LED_YELLOW",
+        "P_LED_RED",
+        "P_LED_BLUE"
+      ]
+    },
+    {
+      "source_id": "example:examples/LEDs/ledBlinkGreen/ledBlinkGreen.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/LEDs/ledBlinkGreen/ledBlinkGreen.ino",
+      "locator": {
+        "path": "examples/LEDs/ledBlinkGreen/ledBlinkGreen.ino"
+      },
+      "evidence": "LED verde piscando",
+      "terms": [
+        "LED verde da ES32Lab",
+        "LEDs",
+        "P_LED_GREEN"
+      ]
+    },
+    {
+      "source_id": "example:examples/LEDs/Potentiometer-TimeLedBlink/Potentiometer-TimeLedBlink.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/LEDs/Potentiometer-TimeLedBlink/Potentiometer-TimeLedBlink.ino",
+      "locator": {
+        "path": "examples/LEDs/Potentiometer-TimeLedBlink/Potentiometer-TimeLedBlink.ino"
+      },
+      "evidence": "LED com potenciometro",
+      "terms": [
+        "LED, potenciometro, intervalo de tempo",
+        "LEDs",
+        "P_LED_GREEN",
+        "P_LED_YELLOW",
+        "P_LED_RED",
+        "P_LED_BLUE",
+        "P_POT1",
+        "P_POT2"
+      ]
+    },
+    {
+      "source_id": "example:examples/Potentiometer/Potentiometer-Reading/Potentiometer-Reading.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Potentiometer/Potentiometer-Reading/Potentiometer-Reading.ino",
+      "locator": {
+        "path": "examples/Potentiometer/Potentiometer-Reading/Potentiometer-Reading.ino"
+      },
+      "evidence": "leitura analogica, potenciometro",
+      "terms": [
+        "leitura analogica, potenciometro",
+        "Potenciometros",
+        "P_POT1",
+        "P_POT2"
+      ]
+    },
+    {
+      "source_id": "example:examples/Potentiometer/Potentiometer-TimeLedBlink/Potentiometer-TimeLedBlink.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Potentiometer/Potentiometer-TimeLedBlink/Potentiometer-TimeLedBlink.ino",
+      "locator": {
+        "path": "examples/Potentiometer/Potentiometer-TimeLedBlink/Potentiometer-TimeLedBlink.ino"
+      },
+      "evidence": "usar potenciometro para controlar tempo",
+      "terms": [
+        "usar potenciometro para controlar tempo",
+        "Potenciometros",
+        "P_LED_GREEN",
+        "P_LED_RED",
+        "P_LED_BLUE",
+        "P_POT1",
+        "P_POT2"
+      ]
+    },
+    {
+      "source_id": "example:examples/AnalogKeyboard/AnalogKeyboard-DebugRead/AnalogKeyboard-DebugRead.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/AnalogKeyboard/AnalogKeyboard-DebugRead/AnalogKeyboard-DebugRead.ino",
+      "locator": {
+        "path": "examples/AnalogKeyboard/AnalogKeyboard-DebugRead/AnalogKeyboard-DebugRead.ino"
+      },
+      "evidence": "diagnostico/calibracao do teclado analogico",
+      "terms": [
+        "diagnostico/calibracao do teclado analogico, leitura bruta, Min/Max/Media",
+        "Teclado Analogico",
+        "ES_AnalogKeyboard",
+        "P_KEYBOARD"
+      ]
+    },
+    {
+      "source_id": "example:examples/AnalogKeyboard/AnalogKeyboard-HoldDownKey/AnalogKeyboard-HoldDownKey.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/AnalogKeyboard/AnalogKeyboard-HoldDownKey/AnalogKeyboard-HoldDownKey.ino",
+      "locator": {
+        "path": "examples/AnalogKeyboard/AnalogKeyboard-HoldDownKey/AnalogKeyboard-HoldDownKey.ino"
+      },
+      "evidence": "detectar tecla mantida pressionada",
+      "terms": [
+        "teclado analogico, hold, tecla mantida pressionada",
+        "Teclado Analogico",
+        "ES_AnalogKeyboard",
+        "P_KEYBOARD"
+      ]
+    },
+    {
+      "source_id": "example:examples/AnalogKeyboard/AnalogKeyboard-PressAndReleaseKey/AnalogKeyboard-PressAndReleaseKey.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/AnalogKeyboard/AnalogKeyboard-PressAndReleaseKey/AnalogKeyboard-PressAndReleaseKey.ino",
+      "locator": {
+        "path": "examples/AnalogKeyboard/AnalogKeyboard-PressAndReleaseKey/AnalogKeyboard-PressAndReleaseKey.ino"
+      },
+      "evidence": "detectar pressionamento e soltura de tecla",
+      "terms": [
+        "teclado analogico, press, release",
+        "Teclado Analogico",
+        "ES_AnalogKeyboard"
+      ]
+    },
+    {
+      "source_id": "example:examples/AnalogKeyboard/AnalogKeyboard-PressKey/AnalogKeyboard-PressKey.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/AnalogKeyboard/AnalogKeyboard-PressKey/AnalogKeyboard-PressKey.ino",
+      "locator": {
+        "path": "examples/AnalogKeyboard/AnalogKeyboard-PressKey/AnalogKeyboard-PressKey.ino"
+      },
+      "evidence": "detectar pressionamento de tecla",
+      "terms": [
+        "detectar pressionamento de tecla",
+        "Teclado Analogico",
+        "ES_AnalogKeyboard"
+      ]
+    },
+    {
+      "source_id": "example:examples/AnalogKeyboard/AnalogKeyboard-ReleaseKey/AnalogKeyboard-ReleaseKey.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/AnalogKeyboard/AnalogKeyboard-ReleaseKey/AnalogKeyboard-ReleaseKey.ino",
+      "locator": {
+        "path": "examples/AnalogKeyboard/AnalogKeyboard-ReleaseKey/AnalogKeyboard-ReleaseKey.ino"
+      },
+      "evidence": "detectar tecla solta",
+      "terms": [
+        "detectar tecla solta",
+        "Teclado Analogico",
+        "ES_AnalogKeyboard"
+      ]
+    },
+    {
+      "source_id": "example:examples/DigitalButton/DigitalButton.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/DigitalButton/DigitalButton.ino",
+      "locator": {
+        "path": "examples/DigitalButton/DigitalButton.ino"
+      },
+      "evidence": "botao em GPIO nativa, press, hold, release",
+      "terms": [
+        "botao em GPIO nativa, press, hold, release",
+        "Botao Digital",
+        "ES_DigitalButton"
+      ]
+    },
+    {
+      "source_id": "example:examples/TimeInterval/TimeInterval-intervalMicros/TimeInterval-intervalMicros.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/TimeInterval/TimeInterval-intervalMicros/TimeInterval-intervalMicros.ino",
+      "locator": {
+        "path": "examples/TimeInterval/TimeInterval-intervalMicros/TimeInterval-intervalMicros.ino"
+      },
+      "evidence": "intervalo em microssegundos",
+      "terms": [
+        "intervalo em microssegundos",
+        "Temporizacao",
+        "ES_TimeInterval"
+      ]
+    },
+    {
+      "source_id": "example:examples/TimeInterval/TimeInterval-intervalMillis/TimeInterval-intervalMillis.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/TimeInterval/TimeInterval-intervalMillis/TimeInterval-intervalMillis.ino",
+      "locator": {
+        "path": "examples/TimeInterval/TimeInterval-intervalMillis/TimeInterval-intervalMillis.ino"
+      },
+      "evidence": "executar tarefa por intervalo sem delay",
+      "terms": [
+        "executar tarefa por intervalo sem delay",
+        "Temporizacao",
+        "ES_TimeInterval"
+      ]
+    },
+    {
+      "source_id": "example:examples/TimeInterval/TimeInterval-stopwatchStartMicros/TimeInterval-stopwatchStartMicros.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/TimeInterval/TimeInterval-stopwatchStartMicros/TimeInterval-stopwatchStartMicros.ino",
+      "locator": {
+        "path": "examples/TimeInterval/TimeInterval-stopwatchStartMicros/TimeInterval-stopwatchStartMicros.ino"
+      },
+      "evidence": "cronometro com microssegundos",
+      "terms": [
+        "cronometro com microssegundos",
+        "Temporizacao",
+        "ES_TimeInterval"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_controlPitchSpeed/ES_Buzzer_controlPitchSpeed.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_controlPitchSpeed/ES_Buzzer_controlPitchSpeed.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_controlPitchSpeed/ES_Buzzer_controlPitchSpeed.ino"
+      },
+      "evidence": "pitch e velocidade",
+      "terms": [
+        "pitch e velocidade",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_POT1",
+        "P_POT2",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_controlVolumePitch/ES_Buzzer_controlVolumePitch.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_controlVolumePitch/ES_Buzzer_controlVolumePitch.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_controlVolumePitch/ES_Buzzer_controlVolumePitch.ino"
+      },
+      "evidence": "volume e pitch",
+      "terms": [
+        "buzzer, controle de volume, controle de pitch",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_POT1",
+        "P_POT2",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_controlVolumeSpeed/ES_Buzzer_controlVolumeSpeed.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_controlVolumeSpeed/ES_Buzzer_controlVolumeSpeed.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_controlVolumeSpeed/ES_Buzzer_controlVolumeSpeed.ino"
+      },
+      "evidence": "volume e velocidade",
+      "terms": [
+        "volume e velocidade",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_POT1",
+        "P_POT2",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_DJPitchSimulation/ES_Buzzer_DJPitchSimulation.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_DJPitchSimulation/ES_Buzzer_DJPitchSimulation.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_DJPitchSimulation/ES_Buzzer_DJPitchSimulation.ino"
+      },
+      "evidence": "simulacao DJ com pitch no buzzer",
+      "terms": [
+        "buzzer, pitch, potenciometros, simulacao DJ",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_POT1",
+        "P_POT2",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_gameOfThrones/ES_Buzzer_gameOfThrones.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_gameOfThrones/ES_Buzzer_gameOfThrones.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_gameOfThrones/ES_Buzzer_gameOfThrones.ino"
+      },
+      "evidence": "melodia Game of Thrones",
+      "terms": [
+        "melodia Game of Thrones, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_HappyBirthday/ES_Buzzer_HappyBirthday.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_HappyBirthday/ES_Buzzer_HappyBirthday.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_HappyBirthday/ES_Buzzer_HappyBirthday.ino"
+      },
+      "evidence": "tocar melodia no buzzer",
+      "terms": [
+        "tocar melodia no buzzer",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_hinoNacionalBrasileiro/ES_Buzzer_hinoNacionalBrasileiro.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_hinoNacionalBrasileiro/ES_Buzzer_hinoNacionalBrasileiro.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_hinoNacionalBrasileiro/ES_Buzzer_hinoNacionalBrasileiro.ino"
+      },
+      "evidence": "melodia Hino Nacional Brasileiro",
+      "terms": [
+        "melodia Hino Nacional Brasileiro, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_jingleBells/ES_Buzzer_jingleBells.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_jingleBells/ES_Buzzer_jingleBells.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_jingleBells/ES_Buzzer_jingleBells.ino"
+      },
+      "evidence": "melodia Jingle Bells",
+      "terms": [
+        "melodia Jingle Bells, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_PinkPanther/ES_Buzzer_PinkPanther.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_PinkPanther/ES_Buzzer_PinkPanther.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_PinkPanther/ES_Buzzer_PinkPanther.ino"
+      },
+      "evidence": "melodia Pink Panther",
+      "terms": [
+        "melodia Pink Panther, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_startWarImperialMarch/ES_Buzzer_startWarImperialMarch.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_startWarImperialMarch/ES_Buzzer_startWarImperialMarch.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_startWarImperialMarch/ES_Buzzer_startWarImperialMarch.ino"
+      },
+      "evidence": "melodia Marcha Imperial Star Wars",
+      "terms": [
+        "melodia Marcha Imperial Star Wars, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_starWar/ES_Buzzer_starWar.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_starWar/ES_Buzzer_starWar.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_starWar/ES_Buzzer_starWar.ino"
+      },
+      "evidence": "melodia Star Wars",
+      "terms": [
+        "melodia Star Wars, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_superMario/ES_Buzzer_superMario.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_superMario/ES_Buzzer_superMario.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_superMario/ES_Buzzer_superMario.ino"
+      },
+      "evidence": "melodia Super Mario",
+      "terms": [
+        "melodia Super Mario, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Buzzer/ES_Buzzer_TakeOnMe/ES_Buzzer_TakeOnMe.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Buzzer/ES_Buzzer_TakeOnMe/ES_Buzzer_TakeOnMe.ino",
+      "locator": {
+        "path": "examples/Buzzer/ES_Buzzer_TakeOnMe/ES_Buzzer_TakeOnMe.ino"
+      },
+      "evidence": "melodia Take On Me",
+      "terms": [
+        "melodia Take On Me, buzzer, notas musicais",
+        "Buzzer",
+        "ES_Buzzer",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_button/i2C_button.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_button/i2C_button.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_button/i2C_button.ino"
+      },
+      "evidence": "botao no expansor",
+      "terms": [
+        "botao no expansor",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX0"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_digitalReadExpander/i2C_digitalReadExpander.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_digitalReadExpander/i2C_digitalReadExpander.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_digitalReadExpander/i2C_digitalReadExpander.ino"
+      },
+      "evidence": "entrada digital pelo expansor",
+      "terms": [
+        "entrada digital pelo expansor",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX0"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_digitalWriteExpander/i2C_digitalWriteExpander.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_digitalWriteExpander/i2C_digitalWriteExpander.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_digitalWriteExpander/i2C_digitalWriteExpander.ino"
+      },
+      "evidence": "saida digital pelo expansor",
+      "terms": [
+        "saida digital pelo expansor",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX0"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_motorControlDirectionInversion/i2C_motorControlDirectionInversion.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_motorControlDirectionInversion/i2C_motorControlDirectionInversion.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_motorControlDirectionInversion/i2C_motorControlDirectionInversion.ino"
+      },
+      "evidence": "inverter direcao do motor pelo expansor",
+      "terms": [
+        "inverter direcao do motor pelo expansor, PCF8574, expansor I2C",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX4",
+        "EX5"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_motorControlDirectionInvert/i2C_motorControlDirectionInvert.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_motorControlDirectionInvert/i2C_motorControlDirectionInvert.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_motorControlDirectionInvert/i2C_motorControlDirectionInvert.ino"
+      },
+      "evidence": "inverter comando de direcao do motor",
+      "terms": [
+        "inverter comando de direcao do motor, PCF8574, expansor I2C",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX4",
+        "EX5"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_motorControlDirectionStop/i2C_motorControlDirectionStop.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_motorControlDirectionStop/i2C_motorControlDirectionStop.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_motorControlDirectionStop/i2C_motorControlDirectionStop.ino"
+      },
+      "evidence": "parar motor pelo expansor",
+      "terms": [
+        "parar motor pelo expansor, PCF8574, expansor I2C",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX4",
+        "EX5"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_motorControlDualMotor/i2C_motorControlDualMotor.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_motorControlDualMotor/i2C_motorControlDualMotor.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_motorControlDualMotor/i2C_motorControlDualMotor.ino"
+      },
+      "evidence": "controlar dois motores pelo expansor",
+      "terms": [
+        "controlar dois motores pelo expansor, PCF8574, expansor I2C",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX4",
+        "EX5",
+        "EX6",
+        "EX7"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_motorControlSetFrequency/i2C_motorControlSetFrequency.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_motorControlSetFrequency/i2C_motorControlSetFrequency.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_motorControlSetFrequency/i2C_motorControlSetFrequency.ino"
+      },
+      "evidence": "ajustar frequencia de controle do motor",
+      "terms": [
+        "ajustar frequencia de controle do motor, PCF8574, expansor I2C",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX4",
+        "EX5"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_motorControlSimple/i2C_motorControlSimple.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_motorControlSimple/i2C_motorControlSimple.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_motorControlSimple/i2C_motorControlSimple.ino"
+      },
+      "evidence": "motor via expansor",
+      "terms": [
+        "motor via expansor",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX4",
+        "EX5"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_multiExpander/i2C_multiExpander.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_multiExpander/i2C_multiExpander.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_multiExpander/i2C_multiExpander.ino"
+      },
+      "evidence": "usar multiplos expansores I2C",
+      "terms": [
+        "usar multiplos expansores I2C, PCF8574, expansor I2C",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX0",
+        "EX1",
+        "EX2",
+        "EX3",
+        "EX4",
+        "EX5",
+        "EX6",
+        "EX7"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_pwm/i2C_pwm.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_pwm/i2C_pwm.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_pwm/i2C_pwm.ino"
+      },
+      "evidence": "PWM simulado no PCF8574",
+      "terms": [
+        "PWM simulado no PCF8574",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574",
+        "EX0",
+        "EX1"
+      ]
+    },
+    {
+      "source_id": "example:examples/i2C_Expander/i2C_scanI2C/i2C_scanI2C.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/i2C_Expander/i2C_scanI2C/i2C_scanI2C.ino",
+      "locator": {
+        "path": "examples/i2C_Expander/i2C_scanI2C/i2C_scanI2C.ino"
+      },
+      "evidence": "localizar dispositivos I2C",
+      "terms": [
+        "localizar dispositivos I2C",
+        "Expansor I2C PCF8574",
+        "ES_PCF8574"
+      ]
+    },
+    {
+      "source_id": "example:examples/SensorDistance/SensorDistanceSimple/SensorDistanceSimple.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/SensorDistance/SensorDistanceSimple/SensorDistanceSimple.ino",
+      "locator": {
+        "path": "examples/SensorDistance/SensorDistanceSimple/SensorDistanceSimple.ino"
+      },
+      "evidence": "leitura simples do VL53L0X",
+      "terms": [
+        "sensor de distancia VL53L0X, leitura em milimetros, timeout",
+        "Sensor De Distancia",
+        "ES_VL53L0X",
+        "ES_VL53L0X_DEFAULT_ADDRESS",
+        "ES_VL53L0X_INVALID_DISTANCE"
+      ]
+    },
+    {
+      "source_id": "example:examples/SensorDistance/SensorDistanceTimingBudget/SensorDistanceTimingBudget.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/SensorDistance/SensorDistanceTimingBudget/SensorDistanceTimingBudget.ino",
+      "locator": {
+        "path": "examples/SensorDistance/SensorDistanceTimingBudget/SensorDistanceTimingBudget.ino"
+      },
+      "evidence": "VL53L0X com timing budget",
+      "terms": [
+        "sensor de distancia VL53L0X, timing budget, estabilidade de leitura",
+        "Sensor De Distancia",
+        "ES_VL53L0X",
+        "ES_VL53L0X_DEFAULT_ADDRESS",
+        "ES_VL53L0X_INVALID_DISTANCE"
+      ]
+    },
+    {
+      "source_id": "example:examples/CarControl/differentialSteering_Bluetooth/differentialSteering_Bluetooth.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/CarControl/differentialSteering_Bluetooth/differentialSteering_Bluetooth.ino",
+      "locator": {
+        "path": "examples/CarControl/differentialSteering_Bluetooth/differentialSteering_Bluetooth.ino"
+      },
+      "evidence": "carro Bluetooth com direcao diferencial",
+      "terms": [
+        "carro Bluetooth com direcao diferencial",
+        "Controle De Carro",
+        "ES_Buzzer",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/CarControl/differentialSteering_CommandTest/differentialSteering_CommandTest.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/CarControl/differentialSteering_CommandTest/differentialSteering_CommandTest.ino",
+      "locator": {
+        "path": "examples/CarControl/differentialSteering_CommandTest/differentialSteering_CommandTest.ino"
+      },
+      "evidence": "carro com direcao diferencial",
+      "terms": [
+        "carro com direcao diferencial",
+        "Controle De Carro",
+        "ES_Buzzer",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/CarControl/frontalSteering_Bluetooth/frontalSteering_Bluetooth.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/CarControl/frontalSteering_Bluetooth/frontalSteering_Bluetooth.ino",
+      "locator": {
+        "path": "examples/CarControl/frontalSteering_Bluetooth/frontalSteering_Bluetooth.ino"
+      },
+      "evidence": "carro Bluetooth com direcao frontal",
+      "terms": [
+        "carro Bluetooth com direcao frontal",
+        "Controle De Carro",
+        "ES_Buzzer",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/CarControl/frontalSteering_CommandTest/frontalSteering_CommandTest.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/CarControl/frontalSteering_CommandTest/frontalSteering_CommandTest.ino",
+      "locator": {
+        "path": "examples/CarControl/frontalSteering_CommandTest/frontalSteering_CommandTest.ino"
+      },
+      "evidence": "carro com direcao frontal",
+      "terms": [
+        "carro com direcao frontal",
+        "Controle De Carro",
+        "ES_Buzzer",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/CarLineFollower/CarLineFollower_DisplayKeyboard/CarLineFollower_DisplayKeyboard.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/CarLineFollower/CarLineFollower_DisplayKeyboard/CarLineFollower_DisplayKeyboard.ino",
+      "locator": {
+        "path": "examples/CarLineFollower/CarLineFollower_DisplayKeyboard/CarLineFollower_DisplayKeyboard.ino"
+      },
+      "evidence": "robo seguidor de linha com display e teclado",
+      "terms": [
+        "robo seguidor de linha com display e teclado",
+        "Robo Seguidor De Linha",
+        "ES_AnalogKeyboard",
+        "ES_TimeInterval",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "ES_CarLineFollower",
+        "ES_TFT",
+        "EX2",
+        "EX3"
+      ]
+    },
+    {
+      "source_id": "example:examples/CarLineFollower/CarLineFollower_Simple/CarLineFollower_Simple.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/CarLineFollower/CarLineFollower_Simple/CarLineFollower_Simple.ino",
+      "locator": {
+        "path": "examples/CarLineFollower/CarLineFollower_Simple/CarLineFollower_Simple.ino"
+      },
+      "evidence": "robo seguidor de linha simples",
+      "terms": [
+        "robo seguidor de linha simples",
+        "Robo Seguidor De Linha",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "ES_CarLineFollower",
+        "EX2",
+        "EX3"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-Copy-LittleFS_to_LittleFS/ES_File-Copy-LittleFS_to_LittleFS.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-Copy-LittleFS_to_LittleFS/ES_File-Copy-LittleFS_to_LittleFS.ino",
+      "locator": {
+        "path": "examples/File/ES_File-Copy-LittleFS_to_LittleFS/ES_File-Copy-LittleFS_to_LittleFS.ino"
+      },
+      "evidence": "copiar arquivo de LittleFS para LittleFS",
+      "terms": [
+        "arquivos, LittleFS, copia de arquivo",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-Copy-SD_to_LittleFS/ES_File-Copy-SD_to_LittleFS.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-Copy-SD_to_LittleFS/ES_File-Copy-SD_to_LittleFS.ino",
+      "locator": {
+        "path": "examples/File/ES_File-Copy-SD_to_LittleFS/ES_File-Copy-SD_to_LittleFS.ino"
+      },
+      "evidence": "copiar arquivo do SD para LittleFS",
+      "terms": [
+        "arquivos, SD, LittleFS, copia de arquivo",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-ListAllFiles/ES_File-ListAllFiles.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-ListAllFiles/ES_File-ListAllFiles.ino",
+      "locator": {
+        "path": "examples/File/ES_File-ListAllFiles/ES_File-ListAllFiles.ino"
+      },
+      "evidence": "listar arquivos",
+      "terms": [
+        "listar arquivos",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-Navigation/ES_File-Navigation.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-Navigation/ES_File-Navigation.ino",
+      "locator": {
+        "path": "examples/File/ES_File-Navigation/ES_File-Navigation.ino"
+      },
+      "evidence": "navegar entre arquivos",
+      "terms": [
+        "navegar entre arquivos",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-Print/ES_File-Print.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-Print/ES_File-Print.ino",
+      "locator": {
+        "path": "examples/File/ES_File-Print/ES_File-Print.ino"
+      },
+      "evidence": "escrever em arquivo",
+      "terms": [
+        "escrever em arquivo",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-ReadFile/ES_File-ReadFile.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-ReadFile/ES_File-ReadFile.ino",
+      "locator": {
+        "path": "examples/File/ES_File-ReadFile/ES_File-ReadFile.ino"
+      },
+      "evidence": "ler arquivo inteiro",
+      "terms": [
+        "ler arquivo inteiro",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-ReadLine/ES_File-ReadLine.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-ReadLine/ES_File-ReadLine.ino",
+      "locator": {
+        "path": "examples/File/ES_File-ReadLine/ES_File-ReadLine.ino"
+      },
+      "evidence": "ler linha especifica",
+      "terms": [
+        "ler linha especifica",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/File/ES_File-Remove/ES_File-Remove.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/File/ES_File-Remove/ES_File-Remove.ino",
+      "locator": {
+        "path": "examples/File/ES_File-Remove/ES_File-Remove.ino"
+      },
+      "evidence": "remover arquivo",
+      "terms": [
+        "arquivos, remover arquivo, apagar arquivo",
+        "Arquivos",
+        "ES_File"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/AnalogClock/AnalogClock.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/AnalogClock/AnalogClock.ino",
+      "locator": {
+        "path": "examples/Display-TFT/AnalogClock/AnalogClock.ino"
+      },
+      "evidence": "relogio analogico no display",
+      "terms": [
+        "display TFT, desenho, relogio analogico",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/BasicCommands/BasicCommands.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/BasicCommands/BasicCommands.ino",
+      "locator": {
+        "path": "examples/Display-TFT/BasicCommands/BasicCommands.ino"
+      },
+      "evidence": "comandos basicos do display",
+      "terms": [
+        "comandos basicos do display",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/DrawCircleAndEllipse/DrawCircleAndEllipse.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/DrawCircleAndEllipse/DrawCircleAndEllipse.ino",
+      "locator": {
+        "path": "examples/Display-TFT/DrawCircleAndEllipse/DrawCircleAndEllipse.ino"
+      },
+      "evidence": "desenhar circulos e elipses",
+      "terms": [
+        "desenhar circulos e elipses",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/DrawLine/DrawLine.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/DrawLine/DrawLine.ino",
+      "locator": {
+        "path": "examples/Display-TFT/DrawLine/DrawLine.ino"
+      },
+      "evidence": "desenhar linhas",
+      "terms": [
+        "desenhar linhas",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/DrawRectangles/DrawRectangles.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/DrawRectangles/DrawRectangles.ino",
+      "locator": {
+        "path": "examples/Display-TFT/DrawRectangles/DrawRectangles.ino"
+      },
+      "evidence": "desenhar retangulos",
+      "terms": [
+        "desenhar retangulos",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/DrawTriangle/DrawTriangle.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/DrawTriangle/DrawTriangle.ino",
+      "locator": {
+        "path": "examples/Display-TFT/DrawTriangle/DrawTriangle.ino"
+      },
+      "evidence": "desenhar triangulos",
+      "terms": [
+        "display TFT, formas geometricas, triangulos",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/PhotoViewerAnalogKeyboard/PhotoViewerAnalogKeyboard.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/PhotoViewerAnalogKeyboard/PhotoViewerAnalogKeyboard.ino",
+      "locator": {
+        "path": "examples/Display-TFT/PhotoViewerAnalogKeyboard/PhotoViewerAnalogKeyboard.ino"
+      },
+      "evidence": "visualizador de fotos com teclado analogico",
+      "terms": [
+        "visualizador de fotos com teclado analogico",
+        "Display TFT",
+        "ES_AnalogKeyboard",
+        "ES_TFT",
+        "P_KEYBOARD"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/Text-DrawNumber/Text-DrawNumber.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/Text-DrawNumber/Text-DrawNumber.ino",
+      "locator": {
+        "path": "examples/Display-TFT/Text-DrawNumber/Text-DrawNumber.ino"
+      },
+      "evidence": "desenhar numeros no display",
+      "terms": [
+        "display TFT, texto, numeros",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/Text-DrawString/Text-DrawString.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/Text-DrawString/Text-DrawString.ino",
+      "locator": {
+        "path": "examples/Display-TFT/Text-DrawString/Text-DrawString.ino"
+      },
+      "evidence": "escrever texto no display",
+      "terms": [
+        "escrever texto no display",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/Text-LoadFontArray/Text-LoadFontArray.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/Text-LoadFontArray/Text-LoadFontArray.ino",
+      "locator": {
+        "path": "examples/Display-TFT/Text-LoadFontArray/Text-LoadFontArray.ino"
+      },
+      "evidence": "carregar fonte em array",
+      "terms": [
+        "display TFT, fontes, texto personalizado",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Display-TFT/Text-PrintAndPrintln/Text-PrintAndPrintln.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Display-TFT/Text-PrintAndPrintln/Text-PrintAndPrintln.ino",
+      "locator": {
+        "path": "examples/Display-TFT/Text-PrintAndPrintln/Text-PrintAndPrintln.ino"
+      },
+      "evidence": "print e println no display",
+      "terms": [
+        "print e println no display",
+        "Display TFT",
+        "ES_TFT"
+      ]
+    },
+    {
+      "source_id": "example:examples/Camera/Camera-DisplayTFT/Camera-DisplayTFT.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Camera/Camera-DisplayTFT/Camera-DisplayTFT.ino",
+      "locator": {
+        "path": "examples/Camera/Camera-DisplayTFT/Camera-DisplayTFT.ino"
+      },
+      "evidence": "exibir camera no display",
+      "terms": [
+        "exibir camera no display",
+        "Camera",
+        "ES_TFT",
+        "ES_Camera"
+      ]
+    },
+    {
+      "source_id": "example:examples/Camera/Camera-SaveFrameToSD/Camera-SaveFrameToSD.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Camera/Camera-SaveFrameToSD/Camera-SaveFrameToSD.ino",
+      "locator": {
+        "path": "examples/Camera/Camera-SaveFrameToSD/Camera-SaveFrameToSD.ino"
+      },
+      "evidence": "salvar frame da camera no SD",
+      "terms": [
+        "salvar frame da camera no SD",
+        "Camera",
+        "ES_AnalogKeyboard",
+        "ES_TFT",
+        "ES_Camera",
+        "P_KEYBOARD"
+      ]
+    },
+    {
+      "source_id": "example:examples/Camera/Camera-StreamHTTP/Camera-StreamHTTP.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Camera/Camera-StreamHTTP/Camera-StreamHTTP.ino",
+      "locator": {
+        "path": "examples/Camera/Camera-StreamHTTP/Camera-StreamHTTP.ino"
+      },
+      "evidence": "stream HTTP da camera",
+      "terms": [
+        "stream HTTP da camera",
+        "Camera",
+        "ES_Camera"
+      ]
+    },
+    {
+      "source_id": "example:examples/Games/SnakeGame/SnakeGame.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Games/SnakeGame/SnakeGame.ino",
+      "locator": {
+        "path": "examples/Games/SnakeGame/SnakeGame.ino"
+      },
+      "evidence": "Snake Game",
+      "terms": [
+        "jogo snake, display TFT, teclado analogico",
+        "Jogos",
+        "ES_AnalogKeyboard",
+        "ES_TimeInterval",
+        "ES_TFT",
+        "P_POT1",
+        "P_KEYBOARD"
+      ]
+    },
+    {
+      "source_id": "example:examples/Games/SpaceInvader/SpaceInvader.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Games/SpaceInvader/SpaceInvader.ino",
+      "locator": {
+        "path": "examples/Games/SpaceInvader/SpaceInvader.ino"
+      },
+      "evidence": "Space Invader",
+      "terms": [
+        "jogo space invader, display TFT, teclado analogico, buzzer",
+        "Jogos",
+        "ES_AnalogKeyboard",
+        "ES_TimeInterval",
+        "ES_Buzzer",
+        "ES_TFT",
+        "P_POT1",
+        "P_KEYBOARD",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/Games/Tetris/Tetris.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/Games/Tetris/Tetris.ino",
+      "locator": {
+        "path": "examples/Games/Tetris/Tetris.ino"
+      },
+      "evidence": "Tetris",
+      "terms": [
+        "jogo tetris, display TFT, teclado analogico",
+        "Jogos",
+        "ES_AnalogKeyboard",
+        "ES_TimeInterval",
+        "ES_TFT",
+        "P_POT1",
+        "P_KEYBOARD"
+      ]
+    },
+    {
+      "source_id": "example:examples/FullProjects/CarLineFollower_DisplayKeyboard/CarLineFollower_DisplayKeyboard.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/FullProjects/CarLineFollower_DisplayKeyboard/CarLineFollower_DisplayKeyboard.ino",
+      "locator": {
+        "path": "examples/FullProjects/CarLineFollower_DisplayKeyboard/CarLineFollower_DisplayKeyboard.ino"
+      },
+      "evidence": "robo seguidor de linha com display e teclado",
+      "terms": [
+        "robo seguidor de linha com display e teclado",
+        "Projetos Completos",
+        "ES_AnalogKeyboard",
+        "ES_TimeInterval",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "ES_CarLineFollower",
+        "ES_TFT",
+        "EX2",
+        "EX3"
+      ]
+    },
+    {
+      "source_id": "example:examples/FullProjects/carRCBluetoothDifferentialSteering-ES_CarControl/carRCBluetoothDifferentialSteering-ES_CarControl.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/FullProjects/carRCBluetoothDifferentialSteering-ES_CarControl/carRCBluetoothDifferentialSteering-ES_CarControl.ino",
+      "locator": {
+        "path": "examples/FullProjects/carRCBluetoothDifferentialSteering-ES_CarControl/carRCBluetoothDifferentialSteering-ES_CarControl.ino"
+      },
+      "evidence": "carro Bluetooth completo com ES_CarControl",
+      "terms": [
+        "carro Bluetooth completo com ES_CarControl",
+        "Projetos Completos",
+        "ES_Buzzer",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "P_BUZZER"
+      ]
+    },
+    {
+      "source_id": "example:examples/FullProjects/carRCBluetoothDifferentialSteering/carRCBluetoothDifferentialSteering.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/FullProjects/carRCBluetoothDifferentialSteering/carRCBluetoothDifferentialSteering.ino",
+      "locator": {
+        "path": "examples/FullProjects/carRCBluetoothDifferentialSteering/carRCBluetoothDifferentialSteering.ino"
+      },
+      "evidence": "carro Bluetooth com direcao diferencial legado",
+      "terms": [
+        "carro Bluetooth, direcao diferencial, exemplo legado",
+        "Projetos Completos",
+        "ES_Buzzer",
+        "ES_PCF8574",
+        "P_BUZZER",
+        "EX0",
+        "EX1",
+        "EX4",
+        "EX5",
+        "EX6",
+        "EX7"
+      ]
+    },
+    {
+      "source_id": "example:examples/FullProjects/carRCBluetoothFrontalSteering-ES_CarControl/carRCBluetoothFrontalSteering-ES_CarControl.ino",
+      "type": "example",
+      "public_url": "https://github.com/ESDeveloperBR/ES32Lab/blob/main/examples/FullProjects/carRCBluetoothFrontalSteering-ES_CarControl/carRCBluetoothFrontalSteering-ES_CarControl.ino",
+      "locator": {
+        "path": "examples/FullProjects/carRCBluetoothFrontalSteering-ES_CarControl/carRCBluetoothFrontalSteering-ES_CarControl.ino"
+      },
+      "evidence": "carro Bluetooth com direcao frontal",
+      "terms": [
+        "carro Bluetooth com direcao frontal",
+        "Projetos Completos",
+        "ES_Buzzer",
+        "ES_PCF8574",
+        "ES_CarControl",
+        "P_BUZZER"
+      ]
+    }
+  ]
+}

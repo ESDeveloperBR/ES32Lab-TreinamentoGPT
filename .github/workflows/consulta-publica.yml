@@ -1,0 +1,17 @@
+name: Conferir consulta publica
+on:
+  push:
+    paths: ['consulta/**', 'Examples_Index.json', 'Video_Catalog.json', '.github/workflows/consulta-publica.yml']
+  pull_request:
+    paths: ['consulta/**', 'Examples_Index.json', 'Video_Catalog.json', '.github/workflows/consulta-publica.yml']
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node consulta/gerar.cjs
+      - run: node consulta/teste.cjs

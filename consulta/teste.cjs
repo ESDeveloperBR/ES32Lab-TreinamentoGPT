@@ -1,0 +1,38 @@
+const assert = require('node:assert/strict');
+const {project} = require('./gerar.cjs');
+const {consultar, endpoint} = require('./consultar.cjs');
+const catalog = require('./v1/catalogo.json');
+const videos = require('../Video_Catalog.json');
+const examples = require('../Examples_Index.json');
+const ok = c => async url => {assert.equal(url, endpoint); return {ok:true,json:async()=>c};};
+async function run() {
+  assert.deepEqual(project(videos, examples), catalog);
+  const call = q => consultar({query_id:'test', ...q}, ok(catalog));
+  const display = await call({terms:'display_connection'});
+  assert.equal(display.matches.length, 1);
+  assert.equal(display.matches[0].public_url, 'https://youtu.be/xpoNbSA8pPM?t=216');
+  assert.equal(display.matches[0].locator.time, '03:36');
+  assert.equal(display.query_id, 'test');
+  assert(Number.isFinite(Date.parse(display.retrieved_at)));
+  const buzzer = await call({type:'example',terms:'super mario'});
+  assert.equal(buzzer.status,'ok');
+  assert.equal(buzzer.matches[0].locator.path,'examples/Buzzer/ES_Buzzer_superMario/ES_Buzzer_superMario.ino');
+  assert.equal((await call({terms:'buzzer_example'})).matches[0].source_id,'video:wMmFRAjCwe4');
+  assert.equal((await call({source_id: buzzer.matches[0].source_id})).matches.length,1);
+  assert.equal((await call({terms:'zz-inexistente'})).status,'not_found');
+  assert.equal((await call({})).status,'needs_clarification');
+  assert.equal((await call({terms:'buzzer',library_version:'9.9'})).status,'version_mismatch');
+  assert.equal((await call({terms:'buzzer',source_revision:'incorrect'})).status,'version_mismatch');
+  assert.equal((await call({terms:'buzzer',scope:'private'})).status,'forbidden');
+  assert.equal((await consultar({terms:'display'},async()=>{throw Error('offline');})).status,'unavailable');
+  const revised = structuredClone(videos);
+  revised.videos[0].chapters[0].topic = 'Capitulo de teste';
+  const next = project(revised, examples);
+  assert.notEqual(next.source_revision,catalog.source_revision);
+  assert.equal((await consultar({terms:'Capitulo de teste'},ok(next))).matches[0].locator.seconds,0);
+  revised.videos[0].url='https://example.com/' + revised.videos[0].id;
+  assert.throws(()=>project(revised,examples));
+  assert.deepEqual(Object.keys(display.matches[0]).sort(),['source_id','type','public_url','locator','evidence','terms'].sort());
+  console.log('OK:',catalog.records.length,'referencias;',catalog.revisions,'sha256',catalog.source_revision);
+}
+run().catch(e=>{console.error(e);process.exitCode=1;});

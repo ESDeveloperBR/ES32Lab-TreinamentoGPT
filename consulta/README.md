@@ -1,0 +1,12 @@
+# Consulta pública ES32Lab
+
+Contrato `0.1.0`. O produtor oferece um índice estático HTTPS, não um endpoint de chat nem um servidor MCP. Não precisa de conta, chave, instalação do plugin ES32Lab nem acesso ao OneDrive.
+
+**GET** [índice público](https://raw.githubusercontent.com/ESDeveloperBR/ES32Lab-TreinamentoGPT/main/consulta/v1/catalogo.json). Use um cliente HTTP autorizado no ambiente do consumidor. Não envie a pergunta, identidade ou histórico na URL. Se não houver acesso de rede, informe indisponibilidade; não finja consulta ao vivo. Para reproduzir uma leitura, substitua `main` pelo SHA do commit ou registre o `source_revision` recebido. Os links de firmware apontam para o código oficial em `main`, que pode evoluir.
+
+1. Confira `domain`, `contract_version`, `source_revision` e `revisions`. O primeiro identifica a autoridade, o segundo o formato; os demais identificam o conteúdo. Não são versões de firmware.
+2. Filtre `records` por `source_id`, `type` ou termos presentes em `terms` e `evidence`. Tipos: `video`, `chapter`, `example`. Ex.: `display_connection` indica o capítulo do conector; `buzzer_example` indica o vídeo; `super mario` com tipo `example` indica o sketch. Se a busca for ampla, apresente as alternativas ou peça contexto.
+3. Use `public_url` como hiperlink na resposta, com `locator` quando disponível. O índice não substitui a documentação de API, pinagem ou compatibilidade. Não infira dependências ou limites elétricos a partir dos títulos. O cliente cuida da redação. Não mostre este índice como referência ao usuário final.
+4. Para Node 18+ há o cliente opcional `consultar.cjs`: `node consulta/consultar.cjs display_connection`. A função exportada `consultar({query_id, terms, type, source_id, source_revision, hardware_version, library_version, scope})` monta o envelope da proposta e consulta somente a URL fixa. Estados: `ok`, `not_found`, `needs_clarification`, `version_mismatch`, `unavailable`, `forbidden`. A revisão de placa/LIB por registro não é atestada nesta versão.
+
+**Manutenção:** edite os catálogos canônicos uma única vez; execute `node consulta/gerar.cjs --write` e `node consulta/teste.cjs`. Entregue o índice regenerado no mesmo commit. `node consulta/gerar.cjs` sem argumentos verifica a correspondência sem escrever. O teste verifica consultas positivas/negativas, alterações da fonte e metadados públicos. Não anexar a pasta ao conhecimento do plugin. Não existe dependência de retorno do ES32Lab para o consumidor.
