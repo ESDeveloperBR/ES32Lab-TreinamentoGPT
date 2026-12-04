@@ -1,0 +1,24 @@
+{
+  "name": "es32lab-mcp",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "snapshot": "node scripts/snapshot.mjs",
+    "test": "node scripts/snapshot.mjs && node --test tests/mcp.mjs",
+    "test:worker": "node tests/worker.mjs",
+    "test:public": "node scripts/snapshot.mjs && node tests/mcp.mjs --public",
+    "local": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "bundle": "wrangler deploy --dry-run --minify --outdir dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

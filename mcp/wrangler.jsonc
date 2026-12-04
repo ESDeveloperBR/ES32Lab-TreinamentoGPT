@@ -1,0 +1,9 @@
+{
+  "name": "es32lab",
+  "main": "src/worker.mjs",
+  "build": { "command": "node scripts/snapshot.mjs" },
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": false },
+  "preview_urls": false
+}
