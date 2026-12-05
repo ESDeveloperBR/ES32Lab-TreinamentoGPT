@@ -1,12 +1,20 @@
 # Política de privacidade do plugin ES32Lab
 
-ES Developer LTDA. · Versão 1.0 · 2 de dezembro de 2026
+ES Developer LTDA. · Versão 1.1 · 4 de dezembro de 2026
 
 ## Quando você usa o plugin
 
-O ES32Lab oferece instruções, exemplos de código e referências de hardware para uso no ChatGPT. O plugin não exige uma conta da ES Developer. Não tem servidor próprio, telemetria individual nem ferramenta que envie as suas conversas para a empresa. Uma pergunta feita no chat não abre um chamado de atendimento.
+O ES32Lab oferece instruções, exemplos de código e referências de hardware para uso no ChatGPT. O plugin não exige uma conta da ES Developer. Uma pergunta feita no chat não abre um chamado de atendimento.
 
 A plataforma que executa o plugin trata os dados de acordo com o serviço, a conta e as configurações aplicáveis. Consulte a [política de privacidade da OpenAI](https://openai.com/policies/privacy-policy/) para informações sobre o ChatGPT e os controles oferecidos pela plataforma.
+
+## Busca de referências oficiais (versões com MCP)
+
+Para localizar vídeos, trechos ou exemplos da ES32Lab, o ChatGPT pode consultar um serviço de leitura da ES Developer hospedado na Cloudflare. A consulta usa palavras-chave extraídas do pedido e, opcionalmente, o tipo de material. O serviço pesquisa um catálogo público e devolve títulos, links e, quando aplicável, o instante do vídeo. Não é necessário identificar o usuário nem enviar a conversa completa para essa busca.
+
+As instruções orientam o assistente a enviar somente termos técnicos. Evite incluir dados pessoais, segredos ou código confidencial nas perguntas. Se essas informações forem incluídas nos termos de busca, também poderão chegar ao serviço. Você pode solicitar uma resposta sem consulta externa.
+
+O código do serviço processa os termos para responder à consulta, sem gravá-los em banco de dados, criar perfis individuais ou encaminhá-los a outro modelo. A infraestrutura de hospedagem pode processar dados técnicos da conexão, como endereço IP da origem da requisição, horário e cabeçalhos, para operação e segurança. O tratamento e a retenção de dados pelos provedores seguem as condições aplicáveis a cada serviço. Consulte também a [política de privacidade da Cloudflare](https://www.cloudflare.com/privacypolicy/).
 
 ## Quando você escreve para o atendimento
 
